@@ -199,6 +199,11 @@ As a spirit
 When he wills, your master only
 Calls you, then 'tis time to hear it".
 
+<div class="post-image">
+  <img src="{{ '/assets/images/ai-protection.jpg' | relative_url }}"
+       alt="A runaway AI broom escaping its sandbox">
+</div>
+
 The apprentice's mistake was not building the broom. It was that, when the flood came, there was no one standing behind it who could stop it, and no one to answer for the damage.
 
 ### The solution: someone must be able to say the word
